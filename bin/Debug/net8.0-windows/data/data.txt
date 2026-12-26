@@ -1,0 +1,8 @@
+﻿price=3200000
+contribution=2400000.0
+annualRatePercent=25.5
+term=25
+termUnits=год
+earlyPaymentEnabled=True
+earlyPaymentMonthly=10000
+loanType=Annuity

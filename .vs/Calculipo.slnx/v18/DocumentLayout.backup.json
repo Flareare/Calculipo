@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\job\\Calc\\calculipo2\\Calculipo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|d:\\job\\calc\\calculipo2\\calculipo\\loader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|solutionrelative:loader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|d:\\job\\calc\\calculipo2\\calculipo\\calculipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|solutionrelative:calculipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|d:\\job\\calc\\calculipo2\\calculipo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|d:\\job\\calc\\calculipo2\\calculipo\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|solutionrelative:calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|d:\\job\\calc\\calculipo2\\calculipo\\calculipo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|solutionrelative:calculipo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|D:\\job\\Calc\\calculipo2\\Calculipo\\calculipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{193EB77A-A3A2-349E-E002-5149E11B6EA5}|Calculipo.csproj|solutionrelative:calculipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Calculipo.Designer.cs",
+              "DocumentMoniker": "D:\\job\\Calc\\calculipo2\\Calculipo\\Calculipo.Designer.cs",
+              "RelativeDocumentMoniker": "Calculipo.Designer.cs",
+              "ToolTip": "D:\\job\\Calc\\calculipo2\\Calculipo\\Calculipo.Designer.cs",
+              "RelativeToolTip": "Calculipo.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T06:30:18.354Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Loader.cs",
+              "DocumentMoniker": "D:\\job\\Calc\\calculipo2\\Calculipo\\Loader.cs",
+              "RelativeDocumentMoniker": "Loader.cs",
+              "ToolTip": "D:\\job\\Calc\\calculipo2\\Calculipo\\Loader.cs",
+              "RelativeToolTip": "Loader.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAA4wFkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T13:35:22.038Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Calculation.cs",
+              "DocumentMoniker": "D:\\job\\Calc\\calculipo2\\Calculipo\\Calculation.cs",
+              "RelativeDocumentMoniker": "Calculation.cs",
+              "ToolTip": "D:\\job\\Calc\\calculipo2\\Calculipo\\Calculation.cs",
+              "RelativeToolTip": "Calculation.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAADwv2wAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T22:23:12.094Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\job\\Calc\\calculipo2\\Calculipo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\job\\Calc\\calculipo2\\Calculipo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T07:48:52.204Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculipo.cs",
+              "DocumentMoniker": "D:\\job\\Calc\\calculipo2\\Calculipo\\Calculipo.cs",
+              "RelativeDocumentMoniker": "Calculipo.cs",
+              "ToolTip": "D:\\job\\Calc\\calculipo2\\Calculipo\\Calculipo.cs",
+              "RelativeToolTip": "Calculipo.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAAANIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T20:08:06.961Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Calculipo.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\job\\Calc\\calculipo2\\Calculipo\\Calculipo.cs",
+              "RelativeDocumentMoniker": "Calculipo.cs",
+              "ToolTip": "D:\\job\\Calc\\calculipo2\\Calculipo\\Calculipo.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Calculipo.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T19:54:47.135Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
